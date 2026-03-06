@@ -1,6 +1,6 @@
 fastapi
 uvicorn
-groq
 python-dotenv
 pydantic
 jinja2
+groq

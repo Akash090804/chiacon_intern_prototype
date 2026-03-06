@@ -142,6 +142,7 @@ A client has described a business problem. Analyse it and respond ONLY with vali
   "business_impact": "2-3 sentences describing the measurable business outcomes the client can expect."
 }}
 
+
 Rules:
 - Always return 2-3 opportunities
 - Be specific to the problem described — avoid generic AI buzzwords
