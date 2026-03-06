@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chiacon AI Prototype</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <h2>Chiacon AI</h2>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section id="hero">
+        <h1>AI Solutions That Drive Business Impact</h1>
+        <p>
+            Chiacon builds intelligent AI systems that help organizations
+            automate processes, improve decision-making, and unlock business value.
+        </p>
+    </section>
+
+
+    <!-- AI USE CASES -->
+    <section id="usecases">
+        <h2>Example AI Use Cases</h2>
+        <ul>
+            <li>AI-powered financial forecasting</li>
+            <li>Automated reporting and analytics</li>
+            <li>Customer support automation</li>
+        </ul>
+    </section>
+
+
+    <!-- AI DEMO SECTION -->
+    <section id="demo">
+
+        <h2>AI Demo</h2>
+        <p>Try our AI tools below.</p>
+
+        <!-- EMAIL GENERATOR -->
+        <div id="email-generator">
+            <h3>AI Email Generator</h3>
+            <input id="company"  placeholder="Company Name" required>
+            <input id="industry" placeholder="Industry" required>
+            <input id="role"     placeholder="Role (e.g., CFO)" required>
+            <button id="generateEmail">Generate Email</button>
+
+            <div id="loading" style="display:none;">
+                Generating AI email...
+            </div>
+
+            <div id="emailCard" class="email-card" style="display:none;">
+                <h4 id="emailSubject"></h4>
+                <p  id="emailBody"></p>
+                <p  id="emailSignature"></p>
+                <button id="copyEmail">Copy Email</button>
+            </div>
+        </div>
+
+        <hr>
+
+        <!-- USE CASE GENERATOR -->
+        <div id="usecase-generator">
+            <h3>AI Use Case Generator</h3>
+            <input id="problem" placeholder="Describe the business problem (e.g. FMCG company struggling with reporting)">
+            <button id="generateUsecase">Generate Use Cases</button>
+
+            <div id="loadingUsecase" style="display:none;">
+                Analysing your problem...
+            </div>
+
+            <!-- Structured result card -->
+            <div id="usecaseCard" class="usecase-card" style="display:none;">
+
+                <!-- Problem Summary -->
+                <div class="uc-section">
+                    <span class="uc-label">Problem Summary</span>
+                    <p id="ucProblemSummary"></p>
+                </div>
+
+                <!-- AI Opportunities -->
+                <div class="uc-section">
+                    <span class="uc-label">AI Opportunities</span>
+                    <div id="ucOpportunities"></div>
+                </div>
+
+                <!-- Business Impact -->
+                <div class="uc-section uc-impact">
+                    <span class="uc-label">Expected Business Impact</span>
+                    <p id="ucBusinessImpact"></p>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <script src="/static/script.js?v=2"></script>
+
+</body>
+</html>
